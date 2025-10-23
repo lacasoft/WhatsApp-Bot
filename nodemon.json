@@ -1,0 +1,17 @@
+{
+    "watch": ["src"],
+    "ext": "ts",
+    "ignore": [
+        "**/*.test.ts",
+        "**/*.spec.ts",
+        "bot_sessions/**",
+        "**/*.log"
+    ],
+    "delay": "3",
+    "execMap": {
+        "ts": "tsx"
+    },
+    "signal": "SIGTERM",
+    "restartable": "rs",
+    "verbose": true
+}
